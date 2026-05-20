@@ -490,9 +490,9 @@ FEATURE_DEPTH = 1280
 DIGRAPHS      = ["dh", "ch", "sh", "ny", "ph", "ts"]
 
 DRIVE_FILES = {
-    "caption_model.keras"    : "1_ahJ11wNBCz5DM83XyyjMlbkefZoddt4",
-    "feature_extractor.keras": "1FkxKKmduQFosbmkHVKzHf1zrXBb2mtNj",
-    "tokenizer.pkl"          : "1oOPJLqsTGJmpqi1tVnZTPceJNGZcFlRX",
+    "caption_model.keras"    : "1TzZNQ7G10oEF0Jt-qkd_jUIvQkSaTL_E",
+    "feature_extractor.keras": "158kHtFDh-m5qBsxyTv8DKL4-KQSKFgSf",
+    "tokenizer.pkl"          : "1MGsLTdYDDxWuHcUKiT8Gu229ySVI5tB_",
 }
 
 
